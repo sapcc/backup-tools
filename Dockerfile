@@ -74,6 +74,8 @@ LABEL source_repository="https://github.com/sapcc/containers" \
   org.opencontainers.image.version=${BININFO_VERSION}
 
 ENV ENV=/usr/bin/motd.sh
+COPY --from=postgres:19-alpine /usr/local/bin/pg_dump /usr/libexec/postgresql19/pg_dump
+RUN /usr/libexec/postgresql19/pg_dump --version >/dev/null
 USER 4200:4200
 WORKDIR /home/appuser
 ENTRYPOINT [ "/usr/bin/backup-server" ]
