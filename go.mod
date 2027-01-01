@@ -8,8 +8,8 @@ require (
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
 	github.com/klauspost/compress v1.20.5
 	github.com/prometheus/client_golang v1.25.0
-	github.com/sapcc/go-api-declarations v1.25.1
-	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
+	github.com/sapcc/go-api-declarations v1.26.0
+	github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d
 	go.xyrillian.de/schwift/v2 v2.2.3
 )
 
